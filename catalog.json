@@ -3,8 +3,14 @@
   "description": "Indice para reinstalar as skills de interface do Cursor.",
   "indexedOn": "2026-12-06",
   "agent": "cursor",
-  "install": "powershell -ExecutionPolicy Bypass -File .\\restore.ps1",
-  "skillsDirectory": "%USERPROFILE%\\.cursor\\skills",
+  "install": {
+    "windows": "powershell -ExecutionPolicy Bypass -File .\\restore.ps1",
+    "linux": "chmod +x ./restore.sh && ./restore.sh"
+  },
+  "skillsDirectory": {
+    "windows": "%USERPROFILE%\\.cursor\\skills",
+    "linux": "$HOME/.cursor/skills"
+  },
   "sources": [
     {
       "source": "cathrynlavery/diagram-design",

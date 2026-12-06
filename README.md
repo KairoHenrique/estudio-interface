@@ -2,21 +2,30 @@
 
 Índice do que está instalado no Cursor para desenhar e construir interface. Vale em todos os projetos. Este arquivo é o guia: quando usar cada coisa e a frase para pedir no chat.
 
-Não há chave de API aqui. A chave do Stitch fica só na sua máquina, em `%USERPROFILE%\.cursor\mcp.json`.
+Não há chave de API aqui. A chave do Stitch fica só na sua máquina: `%USERPROFILE%\.cursor\mcp.json` no Windows e `~/.cursor/mcp.json` no Linux. Os dois sistemas precisam do Node.js 18 ou mais novo.
 
 ## Reinstalar
 
-Na raiz deste repositório:
+Na raiz deste repositório.
+
+Windows:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\restore.ps1
 ```
 
-Isso instala de novo as 68 skills dos 11 repositórios abaixo, liga as pastas que o Cursor lê e copia a skill local `ui-studio`. Abra um chat novo depois.
+Linux:
 
-Para trazer a versão mais recente de cada repositório:
+```bash
+chmod +x ./restore.sh
+./restore.sh
+```
 
-```powershell
+Os dois comandos instalam de novo as 68 skills dos 11 repositórios abaixo, ligam as pastas que o Cursor lê e copiam a skill local `ui-studio`. Abra um chat novo depois.
+
+Para trazer a versão mais recente de cada repositório, no Windows ou no Linux:
+
+```bash
 npx skills update -g
 ```
 
@@ -228,7 +237,7 @@ Outras skills que já vêm nesses repositórios:
 
 O Stitch gera a tela num estúdio visual e devolve HTML. A conta é gratuita, com um saldo de créditos que zera todo dia. Gerar ou editar uma tela gasta crédito. Listar projeto e baixar HTML não gasta.
 
-Para ligar em outra máquina, crie a chave em https://stitch.withgoogle.com (Settings, API Keys). A chave começa com `AQ`. Coloque em `%USERPROFILE%\.cursor\mcp.json`, no formato de `stitch.mcp.example.json`, e atualize o MCP no Cursor.
+Para ligar em outra máquina, crie a chave em https://stitch.withgoogle.com (Settings, API Keys). A chave começa com `AQ`. Coloque no `mcp.json` do Cursor (`%USERPROFILE%\.cursor\mcp.json` no Windows, `~/.cursor/mcp.json` no Linux), no formato de `stitch.mcp.example.json`, e atualize o MCP no Cursor.
 
 ## Copiar um site
 

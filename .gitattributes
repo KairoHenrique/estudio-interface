@@ -1,0 +1,2 @@
+*.sh text eol=lf
+restore.ps1 text eol=crlf
