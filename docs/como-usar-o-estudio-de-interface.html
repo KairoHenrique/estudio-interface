@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<title>Como usar o estúdio de interface</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 16mm 18mm;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    color: #1c1917;
+    background: #fff;
+    font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; color: #1c1917; }
+  h1 { font-size: 26pt; line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 16pt; margin: 0 0 8px; page-break-after: avoid; }
+  h3 { font-size: 12pt; margin: 14px 0 4px; page-break-after: avoid; }
+  p { margin: 0 0 8px; }
+  strong { font-weight: 650; }
+
+  .kicker {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 9pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9a3412;
+    margin: 0 0 10px;
+  }
+
+  .lede { font-size: 12pt; line-height: 1.4; max-width: 42em; }
+
+  .rule { height: 1px; background: #1c1917; border: 0; margin: 14px 0 16px; }
+
+  section { page-break-inside: auto; margin: 0 0 18px; }
+  .keep { break-inside: avoid; page-break-inside: avoid; }
+
+  .meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 14px 0 0;
+  }
+
+  .meta div, .card, .callout {
+    border: 1px solid #d6d3d1;
+    padding: 10px 12px;
+  }
+
+  .meta .label, .card .label {
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #78716c;
+    margin: 0 0 3px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 4px;
+    page-break-inside: auto;
+  }
+
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #e7e5e4;
+    padding: 7px 8px 7px 0;
+  }
+
+  th {
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #78716c;
+    font-weight: 650;
+    border-bottom: 1px solid #1c1917;
+  }
+
+  td:first-child { width: 28%; font-weight: 650; }
+  code, .say {
+    font-family: Consolas, "Cascadia Mono", monospace;
+    font-size: 8.7pt;
+    color: #1c1917;
+  }
+
+  .say {
+    display: block;
+    margin-top: 3px;
+    color: #44403c;
+  }
+
+  ul { margin: 4px 0 8px; padding-left: 18px; }
+  li { margin: 0 0 3px; }
+
+  .callout {
+    background: #fafaf9;
+    margin: 10px 0;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .foot {
+    margin-top: 8px;
+    font-size: 8.5pt;
+    color: #78716c;
+  }
+
+  h2.break { break-before: page; page-break-before: always; }
+</style>
+</head>
+<body>
+
+<section>
+  <p class="kicker">Cursor · vale em todos os projetos</p>
+  <h1>Como usar o estúdio de interface</h1>
+  <p class="lede">As skills já estão instaladas na sua conta. Você não precisa baixar de novo em cada pasta. Abre o projeto, abre um chat novo e pede o trabalho na frase da tabela.</p>
+  <hr class="rule" />
+  <div class="meta">
+    <div>
+      <p class="label">Onde ficam</p>
+      <p><code>C:\Users\kairo\.cursor\skills</code></p>
+      <p>68 skills de design, mais o guia <code>ui-studio</code>, que escolhe a skill quando você não cita o nome.</p>
+    </div>
+    <div>
+      <p class="label">Como pedir</p>
+      <p>Escreve o que quer e o nome da skill. Exemplo: “Cria a landing com hallmark e taste.”</p>
+      <p>Se não citar o nome, o agente ainda escolhe. Citar deixa o resultado mais preciso.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>O que usar em cada momento</h2>
+  <table>
+    <thead>
+      <tr><th>Momento</th><th>Usa isto</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Página nova, site ou landing</td>
+        <td>Hallmark e Taste. Hallmark escolhe o visual. Taste cuida da composição, da foto e da revisão no navegador.</td>
+      </tr>
+      <tr>
+        <td>Paleta, fontes e regras do produto</td>
+        <td>UI/UX Pro Max, antes de desenhar várias telas.</td>
+      </tr>
+      <tr>
+        <td>Construir botões, formulários, dashboard</td>
+        <td>A pilha de código: Tailwind, shadcn/ui, Lucide e Motion. A skill <code>ui-styling</code> acompanha.</td>
+      </tr>
+      <tr>
+        <td>A tela já existe e está genérica</td>
+        <td>Impeccable. Ele revisa e corrige. Para um relatório com prioridades, Better Interface.</td>
+      </tr>
+      <tr>
+        <td>Um problema só: texto, cor, sombra, foco do teclado</td>
+        <td>Better Typography, Better Colors, Better UI, Better Layout, Better Writing ou Better Accessibility.</td>
+      </tr>
+      <tr>
+        <td>Animação, gesto, coisa que trava ou pulo de layout</td>
+        <td>Ask Emil. Ele aponta a skill de movimento certa.</td>
+      </tr>
+      <tr>
+        <td>Apresentação ou pitch</td>
+        <td>Frontend Slides.</td>
+      </tr>
+      <tr>
+        <td>Diagrama de uma ideia</td>
+        <td>Diagram Design.</td>
+      </tr>
+      <tr>
+        <td>Diagrama do código deste repositório</td>
+        <td>Archify. Para um pull request, Archify PR.</td>
+      </tr>
+      <tr>
+        <td>Banner de rede social ou anúncio</td>
+        <td>Banner Design.</td>
+      </tr>
+      <tr>
+        <td>Landing 3D que acompanha o scroll</td>
+        <td>Scroll World. Gasta crédito de vídeo. O agente confirma antes de gerar.</td>
+      </tr>
+      <tr>
+        <td>Desenhar a tela num estúdio visual</td>
+        <td>Google Stitch. Já está conectado. A cota diária é gratuita.</td>
+      </tr>
+      <tr>
+        <td>Copiar a estrutura de um site existente</td>
+        <td>O projeto AI Website Cloner, separado. Não rode isso dentro de outro repositório.</td>
+      </tr>
+      <tr>
+        <td>Protótipo visual antes do código</td>
+        <td>Penpot, no navegador: design.penpot.app.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2 class="break">Frases prontas</h2>
+  <p>Copia, troca o que está entre colchetes e manda no chat do projeto.</p>
+
+  <h3>Página nova</h3>
+  <p class="say">Cria a landing da [marca] com hallmark e taste. O público é [quem]. O tom é [como fala]. A página precisa explicar [o quê] e terminar num botão de [ação].</p>
+
+  <h3>Design system</h3>
+  <p class="say">Monta paleta, fontes e regras desta interface com ui-ux-pro-max. O produto é [tipo]. O clima é [calmo, técnico, editorial].</p>
+
+  <h3>Construir a tela</h3>
+  <p class="say">Constrói [a tela] com Tailwind, shadcn/ui, Lucide e Motion. Segue o design system que acabamos de definir.</p>
+
+  <h3>Revisar</h3>
+  <p class="say">Revisa esta página com impeccable e aplica as correções.</p>
+  <p class="say">Faz um relatório desta tela com better-interface, do problema mais grave ao menor.</p>
+
+  <h3>Ajuste pontual</h3>
+  <div class="grid-2">
+    <div class="keep">
+      <p><strong>Texto</strong></p>
+      <p class="say">Ajusta a tipografia desta página com better-typography.</p>
+      <p><strong>Cor</strong></p>
+      <p class="say">Revisa o contraste e os tokens de cor com better-colors.</p>
+      <p><strong>Sombra, raio, ícone</strong></p>
+      <p class="say">Dá acabamento nesta tela com better-ui.</p>
+    </div>
+    <div class="keep">
+      <p><strong>Layout</strong></p>
+      <p class="say">Reorganiza o agrupamento e o alinhamento com better-layout.</p>
+      <p><strong>Copy</strong></p>
+      <p class="say">Reescreve rótulos, erros e estado vazio com better-writing.</p>
+      <p><strong>Teclado e leitor de tela</strong></p>
+      <p class="say">Corrige foco, nomes acessíveis e formulário com better-accessibility.</p>
+    </div>
+  </div>
+
+  <h3>Movimento</h3>
+  <p class="say">Anima [o elemento] com ask-emil. Quero que a entrada seja curta e que dê para interromper.</p>
+  <p>Ask Emil escolhe entre estas skills. Você também pode citar o nome direto.</p>
+  <table>
+    <thead><tr><th>Quando</th><th>Skill</th></tr></thead>
+    <tbody>
+      <tr><td>Animar um componente do zero</td><td>animate</td></tr>
+      <tr><td>Vários elementos entrando juntos</td><td>choreograph</td></tr>
+      <tr><td>Arrastar, swipe, gaveta, puxar para atualizar</td><td>gestures</td></tr>
+      <tr><td>Acabamento de hover, press e popover</td><td>emil-design-eng</td></tr>
+      <tr><td>Animação travando</td><td>animation-performance</td></tr>
+      <tr><td>Conteúdo pulando quando a página carrega</td><td>fix-layout-shift</td></tr>
+      <tr><td>Animação demais</td><td>remove-animations</td></tr>
+      <tr><td>Onde ainda falta movimento</td><td>find-animation-opportunities</td></tr>
+      <tr><td>Site no celular, toque, notch, zoom do input</td><td>mobile-native</td></tr>
+      <tr><td>App em React Native ou Expo</td><td>animate-expo</td></tr>
+      <tr><td>Toast com Sonner</td><td>ask-sonner</td></tr>
+      <tr><td>Visual no estilo Apple</td><td>apple-design</td></tr>
+      <tr><td>Não sei o nome do efeito</td><td>animation-vocabulary</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2 class="break">Slides, diagramas, banner e 3D</h2>
+
+  <div class="keep">
+    <h3>Frontend Slides</h3>
+    <p>Quando a entrega é uma apresentação no navegador, uma aula ou um pitch. Aceita também a conversão de um PowerPoint.</p>
+    <p class="say">Monta uma apresentação de [N] slides sobre [tema] com frontend-slides. O público é [quem].</p>
+  </div>
+
+  <div class="keep">
+    <h3>Diagram Design</h3>
+    <p>Quando você quer explicar uma ideia com um desenho: fluxo, sequência, linha do tempo, organograma, funil, jornada, mapa. Sai em HTML e SVG.</p>
+    <p class="say">Desenha o fluxo de [processo] com diagram-design.</p>
+  </div>
+
+  <div class="keep">
+    <h3>Archify</h3>
+    <p>Quando o desenho tem de sair do código que já existe: arquitetura, chamadas, banco, ciclo de vida. Archify PR faz o mesmo para as mudanças de um pull request.</p>
+    <p class="say">Explica a arquitetura deste repositório com archify.</p>
+    <p class="say">Mostra o que este pull request mudou, com archify-pr.</p>
+  </div>
+
+  <div class="keep">
+    <h3>Banner Design</h3>
+    <p>Quando a peça é um banner: Instagram, LinkedIn, YouTube, anúncio ou hero.</p>
+    <p class="say">Cria um banner de [plataforma] para [campanha] com banner-design.</p>
+  </div>
+
+  <div class="keep">
+    <h3>Scroll World</h3>
+    <p>Quando a landing deve ser um mundo 3D e a câmera entra em cada cena conforme a pessoa rola a página. A geração dos clipes gasta crédito na Higgsfield ou no Monid. Peça só quando quiser esse efeito, e confirme o gasto antes.</p>
+    <p class="say">Faz uma landing scroll-world da [marca]. As cenas são [lista]. Confirma o custo antes de gerar os vídeos.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="break">A pilha de código</h2>
+  <p>Estas bibliotecas não ficam instaladas em todo disco. O agente adiciona no projeto na hora de construir a interface. Peça “com a pilha padrão” que ele usa esta lista.</p>
+  <table>
+    <thead><tr><th>Biblioteca</th><th>Quando entra</th></tr></thead>
+    <tbody>
+      <tr><td>Tailwind CSS</td><td>Layout, espaço, cor e responsivo por classe.</td></tr>
+      <tr><td>shadcn/ui</td><td>Botão, diálogo, menu, formulário e tabela. O código fica no projeto, para você alterar.</td></tr>
+      <tr><td>Radix UI</td><td>Base do shadcn. Teclado, foco e diálogo já vêm resolvidos. Não instale por cima se o shadcn já cobre o componente.</td></tr>
+      <tr><td>Lucide</td><td>Ícones de linha, no mesmo estilo.</td></tr>
+      <tr><td>Motion</td><td>Animação na web: mola, transição de layout, scroll.</td></tr>
+      <tr><td>Sonner</td><td>Aviso rápido, o toast. “Salvo”, “erro”, “enviando”.</td></tr>
+      <tr><td>Magic UI</td><td>Efeito de vitrine: brilho, card e hero de site institucional.</td></tr>
+      <tr><td>Floating UI</td><td>Menu e balão que não podem sair da tela. Use quando o Radix não posicionar o overlay.</td></tr>
+      <tr><td>dnd-kit</td><td>Arrastar para reordenar lista ou quadro.</td></tr>
+      <tr><td>Recharts</td><td>Gráfico em dashboard.</td></tr>
+      <tr><td>Storybook</td><td>Ver cada componente isolado, em vários estados, sem navegar o app.</td></tr>
+      <tr><td>Playwright</td><td>Abrir o navegador de verdade e conferir se o layout e o clique aguentam.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout keep">
+    <p><strong>Penpot</strong> é o lugar para desenhar o protótipo antes de codar. Abre <code>https://design.penpot.app</code>, desenha a tela e exporta código e variáveis. Não é um pacote do projeto.</p>
+  </div>
+  <p class="say">Constrói o dashboard com a pilha padrão. Gráficos com Recharts, avisos com Sonner, e no fim confere a página com Playwright.</p>
+</section>
+
+<section>
+  <h2>Google Stitch</h2>
+  <p>O Stitch gera a tela num estúdio visual e devolve HTML. A conta é gratuita, com um saldo de créditos que zera todo dia. Gerar ou editar uma tela gasta crédito. Listar projeto e baixar HTML não gasta. A chave já está no Cursor, em <code>C:\Users\kairo\.cursor\mcp.json</code>.</p>
+  <p class="say">Cria no Stitch uma tela de [o quê]. Quando ficar boa, traz o HTML para este projeto.</p>
+  <p>Skills ligadas a isso: <code>stitch-generate-design</code> gera a tela, <code>stitch-loop</code> constrói o site em rodadas, <code>design-md</code> e <code>stitch-extract-design-md</code> extraem o sistema visual, <code>stitch-react-components</code> transforma o desenho em componentes React.</p>
+</section>
+
+<section>
+  <h2>Copiar um site</h2>
+  <p>O AI Website Cloner é um projeto à parte, não uma skill global. Peça para criar uma pasta nova a partir de <code>https://github.com/JCodesMore/ai-website-cloner-template</code>. Dentro desse projeto, o comando é:</p>
+  <p class="say">/clone-website https://o-site.com</p>
+  <p>O agente precisa de navegador ligado. Troque a URL pelo site que você quer recriar e depois peça os ajustes.</p>
+</section>
+
+<section>
+  <h2>Outras skills que já estão instaladas</h2>
+  <table>
+    <thead><tr><th>Peça</th><th>Quando</th></tr></thead>
+    <tbody>
+      <tr><td>variant / prototype</td><td>Ver várias versões de um componente e escolher uma.</td></tr>
+      <tr><td>break-ui / break</td><td>Estressar a tela com nome longo, campo vazio, número enorme e emoji.</td></tr>
+      <tr><td>state-machine</td><td>Ver todos os estados de um componente numa página só.</td></tr>
+      <tr><td>build-design</td><td>Construir a interface a partir de um arquivo do Figma ou de uma imagem.</td></tr>
+      <tr><td>explain-interface</td><td>Explicar como um site ou um efeito foi feito, a partir da URL ou de um print.</td></tr>
+      <tr><td>interface-review</td><td>Revisar o que um branch ou um pull request quebrou na interface.</td></tr>
+      <tr><td>pick-ui-library</td><td>Escolher a biblioteca certa para toast, gráfico, drag ou menu.</td></tr>
+      <tr><td>learn-taste</td><td>Transformar uma correção sua em regra, para o próximo trabalho repetir o acerto.</td></tr>
+      <tr><td>brand / design-system</td><td>Voz da marca, tokens e especificação de componente.</td></tr>
+      <tr><td>shadcn-ui</td><td>Instalar e ajustar componentes shadcn do jeito certo.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Manutenção</h2>
+  <p>Para atualizar todas as skills de uma vez, no terminal:</p>
+  <p class="say">npx skills update -g</p>
+  <p>Abra um chat novo depois de instalar ou atualizar, para a lista completa aparecer.</p>
+  <p class="foot">As skills rodam com a mesma permissão do agente. O Hallmark pode baixar imagens externas e registrar um hook de revisão. O Scroll World gasta crédito de vídeo. O Stitch gasta o saldo diário gratuito ao gerar tela.</p>
+</section>
+
+</body>
+</html>

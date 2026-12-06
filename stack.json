@@ -1,0 +1,21 @@
+{
+  "libraries": [
+    { "name": "Tailwind CSS", "repository": "https://github.com/tailwindlabs/tailwindcss", "when": "Layout, espaco, cor e responsivo." },
+    { "name": "shadcn/ui", "repository": "https://github.com/shadcn-ui/ui", "when": "Componentes de interface cujo codigo fica no projeto." },
+    { "name": "Radix UI", "repository": "https://github.com/radix-ui/primitives", "when": "Base do shadcn para teclado, foco e dialogo." },
+    { "name": "Lucide", "repository": "https://github.com/lucide-icons/lucide", "when": "Icones de linha." },
+    { "name": "Motion", "repository": "https://github.com/motiondivision/motion", "when": "Animacao na web." },
+    { "name": "Magic UI", "repository": "https://github.com/magicuidesign/magicui", "when": "Efeitos de vitrine, hero e cards." },
+    { "name": "Floating UI", "repository": "https://github.com/floating-ui/floating-ui", "when": "Menu e balao que nao podem sair da tela." },
+    { "name": "Sonner", "repository": "https://github.com/emilkowalski/sonner", "when": "Avisos rapidos." },
+    { "name": "dnd-kit", "repository": "https://github.com/clauderic/dnd-kit", "when": "Arrastar para reordenar." },
+    { "name": "Recharts", "repository": "https://github.com/recharts/recharts", "when": "Graficos de dashboard." },
+    { "name": "Storybook", "repository": "https://github.com/storybookjs/storybook", "when": "Catalogo de componentes." },
+    { "name": "Playwright", "repository": "https://github.com/microsoft/playwright", "when": "Abrir o navegador e conferir a pagina." }
+  ],
+  "separateTools": [
+    { "name": "Penpot", "url": "https://design.penpot.app", "when": "Prototipo visual antes do codigo. Nao e pacote do projeto." },
+    { "name": "AI Website Cloner", "repository": "https://github.com/JCodesMore/ai-website-cloner-template", "when": "Projeto separado para recriar um site. Comando interno: /clone-website <url>." },
+    { "name": "Google Stitch", "url": "https://stitch.withgoogle.com", "when": "Gerar tela num estudio visual. Gratuito, com cota diaria. A chave fica so na maquina, no mcp.json." }
+  ]
+}

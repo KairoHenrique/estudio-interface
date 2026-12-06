@@ -1,0 +1,162 @@
+{
+  "name": "estudio-interface",
+  "description": "Indice para reinstalar as skills de interface do Cursor.",
+  "indexedOn": "2026-12-06",
+  "agent": "cursor",
+  "install": "powershell -ExecutionPolicy Bypass -File .\\restore.ps1",
+  "skillsDirectory": "%USERPROFILE%\\.cursor\\skills",
+  "sources": [
+    {
+      "source": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design.git",
+      "commit": "d493a68c765801dc4dd656f023d30534df41f51a",
+      "skills": [
+        "diagram-design"
+      ]
+    },
+    {
+      "source": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills.git",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "skills": [
+        "animate",
+        "animate-expo",
+        "animation-performance",
+        "animation-vocabulary",
+        "apple-design",
+        "ask-emil",
+        "ask-sonner",
+        "break-ui",
+        "choreograph",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "fix-layout-shift",
+        "gestures",
+        "improve-animations",
+        "learn-taste",
+        "mobile-native",
+        "pick-ui-library",
+        "prototype",
+        "remove-animations",
+        "review-animations",
+        "write-swift"
+      ]
+    },
+    {
+      "source": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills.git",
+      "commit": "7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a",
+      "skills": [
+        "design-md",
+        "enhance-prompt",
+        "react-vite-dashboard",
+        "remotion",
+        "shadcn-ui",
+        "site-md",
+        "stitch::code-to-design",
+        "stitch::extract-design-md",
+        "stitch::extract-static-html",
+        "stitch::generate-design",
+        "stitch::manage-design-system",
+        "stitch::react-components",
+        "stitch::react-native",
+        "stitch::upload-to-stitch",
+        "stitch-loop",
+        "taste-design"
+      ]
+    },
+    {
+      "source": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills.git",
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "skills": [
+        "afk",
+        "better-accessibility",
+        "better-colors",
+        "better-interface",
+        "better-layout",
+        "better-motion",
+        "better-typography",
+        "better-ui",
+        "better-writing",
+        "break",
+        "build-design",
+        "explain-interface",
+        "interface-review",
+        "state-machine",
+        "upskill",
+        "variant"
+      ]
+    },
+    {
+      "source": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill.git",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "skills": [
+        "design-taste-frontend"
+      ]
+    },
+    {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "commit": "9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87",
+      "skills": [
+        "banner-design",
+        "brand",
+        "design",
+        "design-system",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ]
+    },
+    {
+      "source": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark.git",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "skills": [
+        "hallmark"
+      ]
+    },
+    {
+      "source": "oso95/scroll-world",
+      "url": "https://github.com/oso95/scroll-world.git",
+      "commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
+      "skills": [
+        "scroll-world"
+      ]
+    },
+    {
+      "source": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable.git",
+      "commit": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5",
+      "skills": [
+        "impeccable"
+      ]
+    },
+    {
+      "source": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify.git",
+      "commit": "a6bc02e150bc12c9394433d16fb063d03a046769",
+      "skills": [
+        "archify",
+        "archify-pr"
+      ]
+    },
+    {
+      "source": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides.git",
+      "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "skills": [
+        "frontend-slides"
+      ]
+    }
+  ],
+  "localSkills": [
+    {
+      "name": "ui-studio",
+      "path": "skills/ui-studio",
+      "note": "Guia local que escolhe a skill e a pilha de bibliotecas. Nao vem de um repositorio externo."
+    }
+  ]
+}
