@@ -1,3 +1,5 @@
+<p align="center"><b>🇧🇷 Português</b> · <a href="README.en.md">🇺🇸 English</a> · <a href="README.es.md">🇪🇸 Español</a></p>
+
 # Estúdio de interface
 
 Índice do que está instalado no Cursor para desenhar e construir interface. Vale em todos os projetos. Este arquivo é o guia: quando usar cada coisa e a frase para pedir no chat.
